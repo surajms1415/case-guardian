@@ -1,0 +1,452 @@
+{
+  "authorities": [
+    {
+      "id": "epfo",
+      "name": "Employees' Provident Fund Organisation (EPFO)",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Ministry of Labour and Employment, Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), Employees' Provident Fund Organisation (EPFO)",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "epfo",
+        "epf",
+        "provident fund",
+        "pf claim",
+        "pf withdrawal",
+        "pf transfer",
+        "pf balance",
+        "uan",
+        "eps",
+        "eps-95",
+        "employee pension scheme",
+        "pf passbook",
+        "epf passbook"
+      ],
+      "notes": "EPFO is a Central Government statutory body. Route to Central regardless of the applicant's state."
+    },
+    {
+      "id": "passport_seva",
+      "name": "Passport Seva (Ministry of External Affairs)",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Ministry of External Affairs, Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), Regional Passport Office / Ministry of External Affairs",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "passport seva",
+        "passport",
+        "passport office",
+        "rpo",
+        "regional passport office",
+        "psk",
+        "popsk",
+        "pcc",
+        "police clearance certificate",
+        "ministry of external affairs",
+        "mea"
+      ],
+      "notes": "Passport issuance is a Central subject under the Ministry of External Affairs."
+    },
+    {
+      "id": "income_tax",
+      "name": "Income Tax Department (CBDT)",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Department of Revenue, Ministry of Finance, Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), Income Tax Department / CBDT",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "income tax",
+        "income tax department",
+        "cbdt",
+        "itr",
+        "tax refund",
+        "itr refund",
+        "tds",
+        "pan card",
+        "pan",
+        "form 16",
+        "cpc",
+        "assessing officer",
+        "e-filing"
+      ],
+      "notes": "Direct taxation is a Central subject administered by CBDT under the Ministry of Finance."
+    },
+    {
+      "id": "indian_railways",
+      "name": "Indian Railways",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Ministry of Railways, Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), Concerned Railway Zone / Railway Board, Indian Railways",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "indian railways",
+        "railway board",
+        "railways",
+        "railway",
+        "southern railway",
+        "northern railway",
+        "western railway",
+        "central railway",
+        "eastern railway",
+        "south central railway",
+        "south western railway",
+        "drm office",
+        "rpf",
+        "rrb",
+        "train",
+        "pnr"
+      ],
+      "notes": "Indian Railways is a Central Government undertaking under the Ministry of Railways."
+    },
+    {
+      "id": "irctc",
+      "name": "Indian Railway Catering and Tourism Corporation (IRCTC)",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Ministry of Railways, Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), IRCTC",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "irctc",
+        "irctc refund",
+        "e-ticket",
+        "rail neer",
+        "tdr",
+        "ticket refund"
+      ],
+      "notes": "IRCTC is a Central PSU under the Ministry of Railways."
+    },
+    {
+      "id": "cbse",
+      "name": "Central Board of Secondary Education (CBSE)",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Ministry of Education, Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), CBSE",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "cbse",
+        "central board of secondary education",
+        "cbse board",
+        "cbse marksheet",
+        "cbse migration",
+        "cbse compartment",
+        "cbse affiliation",
+        "cbse revaluation"
+      ],
+      "notes": "CBSE is an autonomous body under the Central Ministry of Education."
+    },
+    {
+      "id": "uidai",
+      "name": "Unique Identification Authority of India (UIDAI)",
+      "jurisdiction": "Central",
+      "state_or_ut": null,
+      "parent_ministry_or_dept": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+      "public_information_officer": "Central Public Information Officer (CPIO), UIDAI",
+      "portal_name": "RTI Online (Central)",
+      "portal_url": "https://rtionline.gov.in/",
+      "keywords": [
+        "uidai",
+        "aadhaar",
+        "aadhar",
+        "e-aadhaar",
+        "aadhaar update",
+        "aadhaar enrolment",
+        "aadhaar center",
+        "biometric update"
+      ],
+      "notes": "UIDAI is a Central statutory authority under MeitY."
+    },
+    {
+      "id": "ka_revenue",
+      "name": "Karnataka Revenue Department",
+      "jurisdiction": "State",
+      "state_or_ut": "Karnataka",
+      "parent_ministry_or_dept": "Government of Karnataka",
+      "public_information_officer": "Public Information Officer (PIO), Revenue Department, Government of Karnataka",
+      "portal_name": "Karnataka RTI Online",
+      "portal_url": "https://rtionline.karnataka.gov.in/",
+      "keywords": [
+        "karnataka revenue",
+        "revenue department",
+        "land record",
+        "bhoomi",
+        "rtc",
+        "pahani",
+        "mutation",
+        "tahsildar",
+        "khata",
+        "encumbrance"
+      ],
+      "notes": "State department handling land records, mutation, and revenue administration in Karnataka."
+    },
+    {
+      "id": "ka_bbmp",
+      "name": "Bruhat Bengaluru Mahanagara Palike (BBMP)",
+      "jurisdiction": "State",
+      "state_or_ut": "Karnataka",
+      "parent_ministry_or_dept": "Urban Development Department, Government of Karnataka",
+      "public_information_officer": "Public Information Officer (PIO), Bruhat Bengaluru Mahanagara Palike (BBMP)",
+      "portal_name": "Karnataka RTI Online",
+      "portal_url": "https://rtionline.karnataka.gov.in/",
+      "keywords": [
+        "bbmp",
+        "bruhat bengaluru mahanagara palike",
+        "e-khata",
+        "property tax",
+        "ward office",
+        "building plan",
+        "trade license"
+      ],
+      "notes": "Municipal body for Bengaluru under the Government of Karnataka."
+    },
+    {
+      "id": "ka_police",
+      "name": "Karnataka State Police",
+      "jurisdiction": "State",
+      "state_or_ut": "Karnataka",
+      "parent_ministry_or_dept": "Home Department, Government of Karnataka",
+      "public_information_officer": "Public Information Officer (PIO), Karnataka State Police",
+      "portal_name": "Karnataka RTI Online",
+      "portal_url": "https://rtionline.karnataka.gov.in/",
+      "keywords": [
+        "karnataka police",
+        "bengaluru police",
+        "bangalore police",
+        "state police",
+        "police station",
+        "fir"
+      ],
+      "notes": "Police is a State subject under the Home Department, Government of Karnataka."
+    },
+    {
+      "id": "ka_transport",
+      "name": "Karnataka Transport Department (RTO)",
+      "jurisdiction": "State",
+      "state_or_ut": "Karnataka",
+      "parent_ministry_or_dept": "Transport Department, Government of Karnataka",
+      "public_information_officer": "Public Information Officer (PIO), Transport Department / RTO, Government of Karnataka",
+      "portal_name": "Karnataka RTI Online",
+      "portal_url": "https://rtionline.karnataka.gov.in/",
+      "keywords": [
+        "karnataka transport",
+        "karnataka rto",
+        "rto",
+        "driving license",
+        "vehicle registration",
+        "rc card"
+      ],
+      "notes": "Road transport licensing and vehicle registration in Karnataka."
+    },
+    {
+      "id": "ts_revenue",
+      "name": "Telangana Revenue Department",
+      "jurisdiction": "State",
+      "state_or_ut": "Telangana",
+      "parent_ministry_or_dept": "Government of Telangana",
+      "public_information_officer": "Public Information Officer (PIO), Revenue Department, Government of Telangana",
+      "portal_name": "Telangana RTI Portal",
+      "portal_url": "https://rti.telangana.gov.in/",
+      "keywords": [
+        "telangana revenue",
+        "revenue department",
+        "dharani",
+        "bhu bharati",
+        "pattadar",
+        "tahsildar",
+        "mro",
+        "land record",
+        "mutation"
+      ],
+      "notes": "State department handling land records and revenue administration in Telangana."
+    },
+    {
+      "id": "ts_ghmc",
+      "name": "Greater Hyderabad Municipal Corporation (GHMC)",
+      "jurisdiction": "State",
+      "state_or_ut": "Telangana",
+      "parent_ministry_or_dept": "Municipal Administration & Urban Development, Government of Telangana",
+      "public_information_officer": "Public Information Officer (PIO), Greater Hyderabad Municipal Corporation (GHMC)",
+      "portal_name": "Telangana RTI Portal",
+      "portal_url": "https://rti.telangana.gov.in/",
+      "keywords": [
+        "ghmc",
+        "greater hyderabad municipal corporation",
+        "hyderabad municipal",
+        "trade license",
+        "property tax",
+        "building permission"
+      ],
+      "notes": "Municipal body for Hyderabad under the Government of Telangana."
+    },
+    {
+      "id": "ts_police",
+      "name": "Telangana State Police",
+      "jurisdiction": "State",
+      "state_or_ut": "Telangana",
+      "parent_ministry_or_dept": "Home Department, Government of Telangana",
+      "public_information_officer": "Public Information Officer (PIO), Telangana State Police",
+      "portal_name": "Telangana RTI Portal",
+      "portal_url": "https://rti.telangana.gov.in/",
+      "keywords": [
+        "telangana police",
+        "hyderabad police",
+        "state police",
+        "police station",
+        "fir"
+      ],
+      "notes": "Police is a State subject under the Home Department, Government of Telangana."
+    },
+    {
+      "id": "ts_transport",
+      "name": "Telangana Transport Department (RTA)",
+      "jurisdiction": "State",
+      "state_or_ut": "Telangana",
+      "parent_ministry_or_dept": "Transport Department, Government of Telangana",
+      "public_information_officer": "Public Information Officer (PIO), Transport Department / RTA, Government of Telangana",
+      "portal_name": "Telangana RTI Portal",
+      "portal_url": "https://rti.telangana.gov.in/",
+      "keywords": [
+        "telangana transport",
+        "telangana rta",
+        "rta",
+        "rto",
+        "driving license",
+        "vehicle registration",
+        "rc card"
+      ],
+      "notes": "Road transport licensing and vehicle registration in Telangana."
+    },
+    {
+      "id": "mh_revenue",
+      "name": "Maharashtra Revenue and Forest Department",
+      "jurisdiction": "State",
+      "state_or_ut": "Maharashtra",
+      "parent_ministry_or_dept": "Government of Maharashtra",
+      "public_information_officer": "Public Information Officer (PIO), Revenue and Forest Department, Government of Maharashtra",
+      "portal_name": "Maharashtra RTI Online",
+      "portal_url": "https://rtionline.maharashtra.gov.in/",
+      "keywords": [
+        "maharashtra revenue",
+        "revenue department",
+        "satbara",
+        "7/12",
+        "mahabhulekh",
+        "talathi",
+        "tahsildar",
+        "land record",
+        "mutation"
+      ],
+      "notes": "State department handling 7/12 extracts, land records, and revenue matters in Maharashtra."
+    },
+    {
+      "id": "mh_bmc",
+      "name": "Brihanmumbai Municipal Corporation (BMC)",
+      "jurisdiction": "State",
+      "state_or_ut": "Maharashtra",
+      "parent_ministry_or_dept": "Urban Development Department, Government of Maharashtra",
+      "public_information_officer": "Public Information Officer (PIO), Brihanmumbai Municipal Corporation (BMC)",
+      "portal_name": "Maharashtra RTI Online",
+      "portal_url": "https://rtionline.maharashtra.gov.in/",
+      "keywords": [
+        "bmc",
+        "mcgm",
+        "brihanmumbai municipal corporation",
+        "mumbai municipal",
+        "property tax",
+        "ward office",
+        "building plan"
+      ],
+      "notes": "Municipal body for Mumbai under the Government of Maharashtra."
+    },
+    {
+      "id": "mh_police",
+      "name": "Maharashtra Police",
+      "jurisdiction": "State",
+      "state_or_ut": "Maharashtra",
+      "parent_ministry_or_dept": "Home Department, Government of Maharashtra",
+      "public_information_officer": "Public Information Officer (PIO), Maharashtra Police",
+      "portal_name": "Maharashtra RTI Online",
+      "portal_url": "https://rtionline.maharashtra.gov.in/",
+      "keywords": [
+        "maharashtra police",
+        "mumbai police",
+        "pune police",
+        "state police",
+        "police station",
+        "fir"
+      ],
+      "notes": "Police is a State subject under the Home Department, Government of Maharashtra."
+    },
+    {
+      "id": "mh_transport",
+      "name": "Maharashtra Motor Vehicles Department (RTO)",
+      "jurisdiction": "State",
+      "state_or_ut": "Maharashtra",
+      "parent_ministry_or_dept": "Transport Department, Government of Maharashtra",
+      "public_information_officer": "Public Information Officer (PIO), Motor Vehicles Department / RTO, Government of Maharashtra",
+      "portal_name": "Maharashtra RTI Online",
+      "portal_url": "https://rtionline.maharashtra.gov.in/",
+      "keywords": [
+        "maharashtra transport",
+        "maharashtra rto",
+        "rto",
+        "driving license",
+        "vehicle registration",
+        "rc card"
+      ],
+      "notes": "Motor vehicle licensing and registration in Maharashtra."
+    },
+    {
+      "id": "dl_revenue",
+      "name": "Revenue Department, Government of NCT of Delhi",
+      "jurisdiction": "UT",
+      "state_or_ut": "Delhi",
+      "parent_ministry_or_dept": "Government of National Capital Territory of Delhi",
+      "public_information_officer": "Public Information Officer (PIO), Revenue Department, GNCTD",
+      "portal_name": "Delhi RTI Online",
+      "portal_url": "https://rtionline.delhi.gov.in/",
+      "keywords": [
+        "delhi revenue",
+        "gnctd",
+        "sdm delhi",
+        "revenue department",
+        "caste certificate delhi",
+        "domicile delhi"
+      ],
+      "notes": "Union Territory department under the Government of NCT of Delhi."
+    },
+    {
+      "id": "ch_estate",
+      "name": "Estate Office, Chandigarh Administration",
+      "jurisdiction": "UT",
+      "state_or_ut": "Chandigarh",
+      "parent_ministry_or_dept": "Chandigarh Administration",
+      "public_information_officer": "Central Public Information Officer (CPIO), Estate Office, Chandigarh Administration",
+      "portal_name": "Chandigarh RTI",
+      "portal_url": "https://chandigarh.gov.in/",
+      "keywords": [
+        "chandigarh estate office",
+        "estate office chandigarh",
+        "chandigarh administration"
+      ],
+      "notes": "Union Territory administration authority for Chandigarh."
+    }
+  ],
+  "state_aliases": {
+    "Karnataka": ["karnataka", "bengaluru", "bangalore", "mysuru", "mysore", "mangaluru", "mangalore", "hubballi", "hubli", "belagavi"],
+    "Telangana": ["telangana", "hyderabad", "secunderabad", "warangal", "nizamabad", "karimnagar", "khammam"],
+    "Maharashtra": ["maharashtra", "mumbai", "pune", "nagpur", "thane", "nashik", "aurangabad", "navi mumbai"],
+    "Delhi": ["delhi", "new delhi", "nct of delhi", "gnctd"],
+    "Chandigarh": ["chandigarh"]
+  }
+}

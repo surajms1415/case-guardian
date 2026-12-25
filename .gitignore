@@ -1,0 +1,7 @@
+.env
+*.db
+outbox.jsonl
+whatsapp_media/
+__pycache__/
+.pytest_cache/
+*.pyc
